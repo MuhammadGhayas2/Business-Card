@@ -1,0 +1,37 @@
+body {
+    margin: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    width: 400px;
+    margin: 0px auto;
+    background-color: #c1121f;
+    border-bottom: 6px solid #780000;
+    box-shadow: 8px 8px 1px 4px rgba(0, 0, 0, 0.2);
+    animation: cardAnimation 4s infinite;
+    
+}
+.card:hover{
+    background-color: aqua;
+     border-bottom: 6px solid #3a5a40;
+}
+@keyframes cardAnimation{
+    from{background-color: #780000;}
+    to{background-color: #3a5a40;}
+}
+
+/* .dotted{
+    border: 1px dotted blue;
+} */
+.text {
+    text-align: center;
+}
